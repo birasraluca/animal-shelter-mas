@@ -147,6 +147,10 @@ java animalshelter.Main
 ## Screenshots
 
 ### Dashboard
+<img width="1475" height="844" alt="Screenshot 2026-05-19 090821" src="https://github.com/user-attachments/assets/8842439f-03d9-4b02-b082-79c12a5a4718" />
 
 
 ### Console Logs
+<img width="737" height="367" alt="Screenshot 2026-05-19 090850" src="https://github.com/user-attachments/assets/9ac54138-b5ca-48f4-a031-4dfb7927a8f6" />
+<img width="1292" height="420" alt="Screenshot 2026-05-19 090907" src="https://github.com/user-attachments/assets/b3b52f07-ada3-4108-954c-5bf3b3c34348" />
+
